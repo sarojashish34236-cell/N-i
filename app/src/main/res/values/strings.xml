@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Jarvis AI</string>
+    <string name="tab_command">Command</string>
+    <string name="tab_briefings">Briefings</string>
+    <string name="tab_systems">Systems</string>
+    <string name="placeholder_notice_short">Sample Mode · Enable Firebase to connect live Gemini AI</string>
+    <string name="placeholder_notice_title">Demo Responses Active</string>
+    <string name="placeholder_notice_body">Live Gemini responses in AI Studio Android apps require Firebase AI Logic. Responses shown here are clearly labeled sample outputs until Firebase is enabled.</string>
+    <string name="voice_hint">Tap the core or mic to speak</string>
+    <string name="command_input_hint">Issue a command or ask anything…</string>
+    <string name="send_command">Send command</string>
+    <string name="attach_image">Attach image</string>
+    <string name="remove_image">Remove attached image</string>
+    <string name="start_listening">Start voice listening</string>
+    <string name="stop_listening">Stop voice listening</string>
+    <string name="speak_response">Read response aloud</string>
+    <string name="stop_speaking">Stop speaking</string>
+    <string name="copy_response">Copy response</string>
+    <string name="generate_briefing">Run Briefing</string>
+    <string name="clear_history">Clear Log</string>
+    <string name="mic_permission_needed">Microphone permission is required for voice commands.</string>
+    <string name="hud_banner_desc">Jarvis orbital HUD telemetry banner</string>
+</resources>
